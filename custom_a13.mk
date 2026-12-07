@@ -4,9 +4,9 @@
 #
 
 $(call inherit-product, device/samsung/a13/device.mk)
-$(call inherit-product, device/samsung/s5e3830-common/lineage_common.mk)
+$(call inherit-product, device/samsung/s5e3830-common/custom_common.mk)
 
-PRODUCT_NAME := lineage_a13
+PRODUCT_NAME := custom_a13
 PRODUCT_DEVICE := a13
 PRODUCT_SYSTEM_DEVICE := a13
 
