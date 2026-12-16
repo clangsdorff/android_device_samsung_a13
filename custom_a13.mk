@@ -38,7 +38,7 @@ PRODUCT_COPY_FILES += \
 $(call inherit-product, vendor/samsung/a13/a13-vendor.mk)
 
 # Device identifier
-PRODUCT_NAME := lineage_a13
+PRODUCT_NAME := custom_a13
 PRODUCT_DEVICE := a13
 PRODUCT_SYSTEM_DEVICE := a13
 
