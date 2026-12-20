@@ -13,6 +13,10 @@ $(call inherit-product, device/samsung/s5e3830-common/products/radio_hal.mk)
 PRODUCT_SOONG_NAMESPACES += \
     $(DEVICE_PATH)
 
+# Audio
+PRODUCT_COPY_FILES += \
+    $(DEVICE_PATH)/configs/audio/mixer_paths.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mixer_paths.xml
+
 # NFC
 PRODUCT_PACKAGES += \
     android.hardware.nfc-service.nxp \
