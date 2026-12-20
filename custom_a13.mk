@@ -23,6 +23,7 @@ PRODUCT_SOONG_NAMESPACES += \
 
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/nfc/com.nxp.mifare.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/com.nxp.mifare.xml \
+    $(DEVICE_PATH)/nfc/nxp/nfc-service-nxp_a13.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nfc-service-nxp_a13.rc \
     vendor/samsung/a13/proprietary/vendor/etc/nfc/libnfc-nxp_RF.conf:$(TARGET_COPY_OUT_VENDOR)/libnfc-nxp_RF.conf
 
 # Overlays
