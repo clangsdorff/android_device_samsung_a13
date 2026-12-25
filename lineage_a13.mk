@@ -48,13 +48,18 @@ PRODUCT_NAME := lineage_a13
 PRODUCT_DEVICE := a13
 PRODUCT_SYSTEM_DEVICE := a13
 
-# The A13 port keeps the A14 identity
-PRODUCT_MODEL := SM-A145F
-PRODUCT_SYSTEM_NAME := a14nsxx
-PRODUCT_SYSTEM_MODEL := SM-A145F
+# Real A13 model name. Fingerprint as supplied, not verified against stock
+PRODUCT_MODEL := SM-A135F
+PRODUCT_SYSTEM_NAME := a13nsxx
+PRODUCT_SYSTEM_MODEL := SM-A135F
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="a14nsxx-user 15 AP3A.240905.015.A2 A145FXXSGDZK1 release-keys" \
-    BuildFingerprint=samsung/a14nsxx/a14:15/AP3A.240905.015.A2/A145FXXSGDZK1:user/release-keys \
-    DeviceProduct=a14nsxx \
-    SystemName=a14nsxx
+    BuildDesc="a13nsxx-user 17 CP4A.261205.010 A135FXXSEEZB2 release-keys" \
+    BuildFingerprint=samsung/a13nsxx/a13:17/CP4A.261205.010/A135FXXSEEZB2:user/release-keys \
+    DeviceProduct=a13nsxx \
+    SystemName=a13nsxx
+
+# backuptool, the OTA updater-script extracts the install/ folder
+PRODUCT_COPY_FILES += \
+    vendor/lineage/prebuilt/common/bin/backuptool.sh:install/bin/backuptool.sh \
+    vendor/lineage/prebuilt/common/bin/backuptool.functions:install/bin/backuptool.functions

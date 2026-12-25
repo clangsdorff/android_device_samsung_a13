@@ -56,7 +56,8 @@ BOARD_RAMDISK_USE_LZ4 := false
 BOARD_RAMDISK_USE_XZ := true
 
 # Recovery
-TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/configs/init/fstab/fstab.s5e3830
+# Separate copy: recovery leaves 20 KB free at the end of /data when formatting, like TWRP
+TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/configs/init/fstab/recovery.fstab
 
 # Releasetools
 TARGET_OTA_ASSERT_DEVICE := a13,a14
